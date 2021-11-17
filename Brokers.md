@@ -1,0 +1,2 @@
+The brokers provided by the ccxt packages can be installed extending the cctxBroker class, the exchanges available to be implemented with this package are:
+https://ccxt.readthedocs.io/en/latest/manual.html#exchanges
